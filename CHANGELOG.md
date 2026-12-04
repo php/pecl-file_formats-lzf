@@ -1,5 +1,8 @@
 # Unreleased
 
+
+# Version 1.7.1 - 2026-12-04
+
 - fix for extended `php_stream_filter_ops` with seek method in PHP 8.6
 
 # Version 1.7.0 - 2022-01-04
