@@ -13,11 +13,13 @@ build/
 config.guess
 config.h
 config.h.in
+config.h.in~
 config.log
 config.nice
 config.status
 config.sub
 configure
+configure~
 configure.in
 configure.ac
 install-sh
@@ -28,6 +30,7 @@ missing
 mkinstalldirs
 run-tests.php
 tmp-php.ini
+*.dep
 modules
 tests/*.diff
 tests/*.exp

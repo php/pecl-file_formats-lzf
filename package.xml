@@ -20,9 +20,9 @@ http://pear.php.net/dtd/package-2.0.xsd">
   <email>mg@iceni.pl</email>
   <active>yes</active>
  </lead>
- <date>2026-07-17</date>
+ <date>2026-12-04</date>
  <version>
-  <release>1.7.1dev</release>
+  <release>1.7.1</release>
   <api>1.7.0</api>
  </version>
  <stability>
@@ -59,6 +59,8 @@ http://pear.php.net/dtd/package-2.0.xsd">
    <file name="config.w32" role="src" />
    <file name="CREDITS" role="doc" />
    <file name="LICENSE" role="doc" />
+   <file name="README.md" role="doc" />
+   <file name="CHANGELOG.md" role="doc" />
    <file name="lzf.c" role="src" />
    <file name="lzf.stub.php" role="src" />
    <file name="lzf_arginfo.h" role="src" />
